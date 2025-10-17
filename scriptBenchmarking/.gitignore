@@ -1,0 +1,21 @@
+.venv
+swe-bench-verified.jsonl
+# Editor configuration marker files
+.copilot_configured
+.cursor_configured
+.cora_configured
+
+# Editor user data directories
+Copilot_UserData/
+Cora_UserData/
+
+# Editor working folders
+Copilot/
+Cursor/
+Cora/
+
+# Prediction output files
+predictions-*.jsonl
+
+# Log files
+*.log
